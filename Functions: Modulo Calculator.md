@@ -13,7 +13,12 @@ To write a Python program that defines a function which accepts two values and r
 ## 🧾 Program
 
 Add code Here
+```
+a = 16
+print(bin(a))
+```
 
 ## Output
+0b10000
 
 ## Result
